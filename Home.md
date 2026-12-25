@@ -1,5 +1,7 @@
 # Frontend Skills
 
+![Frontend Skills: a picture of the project above a band with its logo, its name and skills.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/frontend-skills/images/banner.jpg)
+
 Frontend Skills is an open-source dictionary of **skills** (instructions a coding agent loads when it needs them) and **rules** (one sentence each, with a stable id, a severity and a public source) for HTML, CSS, JavaScript and the frameworks built on them, plus a command that fits the dictionary to one project.
 
 The command reads the project's stack, installs only the skills that apply in the format each coding agent reads, and audits the source against the rules. It works towards WCAG 2.2 AA, good Lighthouse results and layouts that hold from 320 px up, and says plainly which problems automated checks cannot find.
@@ -16,6 +18,8 @@ Website: [skills.dawidolko.pl](https://skills.dawidolko.pl) (rule dictionary, sk
 - Static audit of HTML, JSX/TSX, Vue, Svelte, Astro and Angular templates, CSS, SCSS and Less, with a Markdown report, compact JSON and exit codes by severity
 - `audit --url` runs Lighthouse and axe-core on a running page, fetched only after you agree
 - Safe install: one marked block in shared files, every written file recorded with its hash, `uninstall` removes only what still matches
+
+![Terminal: frontend-skills audit reads 3 files with 131 rules and reports a11y/img-alt and a11y/input-label as critical, a11y/focus-visible and a11y/no-click-on-static as serious, js/asset-import as moderate, each with its first file and line.](https://skills.dawidolko.pl/media/audit.svg)
 
 ## Tech stack
 

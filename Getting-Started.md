@@ -11,6 +11,8 @@ npx github:dawidolko/frontend-skills audit           # write frontend-report.md
 npx github:dawidolko/frontend-skills uninstall       # remove what it wrote
 ```
 
+![Terminal: frontend-skills init detects react 19.3.1, typescript 7.0.2, tailwind, vitest and testing-library, installs 43 skills for Claude Code and Cursor into .claude/skills, writes 173 files, updates CLAUDE.md and runs the first audit: 2 critical, 3 serious, 4 moderate, 5 minor findings.](https://skills.dawidolko.pl/media/init.svg)
+
 ## Commands
 
 Every command takes `--cwd <dir>` and `--help`.
@@ -28,6 +30,8 @@ Every command takes `--cwd <dir>` and `--help`.
 | `tokens` | Estimated token cost of what is installed |
 
 `audit` exit codes: `0` nothing at or above `--fail-on` (default `serious`), `1` something is, `2` usage error, `3` a requested tool is not available.
+
+![Terminal: frontend-skills explain a11y/img-alt prints the rule (critical, static, WCAG 1.1.1 level A), why it matters, how to fix it, bad and good examples, three sources and the skill that teaches it.](https://skills.dawidolko.pl/media/explain.svg)
 
 ## Develop on the repository
 
